@@ -41,3 +41,31 @@ Scraptooth Goblin media retain their previous provenance.
 The main `gameplay-8ce22878163d.png` image was replaced on October 21, 2026, with a screenshot
 supplied by the portfolio owner, showing street combat against Scraptooth goblins.
 The supplied image is used without image edits.
+
+## December 2026 UI refresh
+
+On December 6, 2026, the portfolio owner supplied new screenshots after a UI
+overhaul (crawler HUD, Loot, Skills and Crawler screens, achievement toasts and
+neighborhood bosses). They were converted to opaque PNGs without other edits,
+except `goblin-chieftain-boss.png`, which had the 29-pixel Windows title bar
+cropped from the top.
+
+| File | What it shows |
+| --- | --- |
+| `gameplay-ce2cb2efeddb.png` | Hero and Overview image: night street combat with the new HUD |
+| `pointy-end-first.png` | In-world achievement toast with AI commentary |
+| `fence-hoppers-sneakers.png` | Loot screen revealing a custom reward item and its motto |
+| `skills-exposing-slash.png` | Skills screen and skill detail |
+| `goblin-chieftain-boss.png` | Neighborhood boss fight with bound skill slots |
+| `system-message-toast.png` | In-world System message banner with the host's remark |
+| `system-messages.png` | System screen: host messages beside recorded gameplay events |
+| `service-interrupt-quest.png` | Quests screen showing the Service Interrupt side quest |
+
+Both System captures show the authored floor objective (defeat the Fare Auditor)
+with host commentary; they are not evidence of a generated objective.
+
+Model, mod commit, and whether any recognition was forced were not recorded for
+these captures. The previous hero, `gameplay-8ce22878163d.png`, and the October
+captures `host-reactions.png`, `loose-teeth-quest.png`, `one-kill-two-fuses.png`
+and `overzealous-fuse-kit.png` are retained but no longer displayed.
+`quest-inspection.png` (Developer tooling) still shows the pre-overhaul UI.
